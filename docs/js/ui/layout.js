@@ -117,3 +117,4 @@ export function mountLayout() {
 }
 
 mountLayout();
+document.documentElement.classList.add('ly-ready');
